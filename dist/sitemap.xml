@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://evsigma-demo.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://evsigma-demo.example/scooters</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://evsigma-demo.example/batteries</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://evsigma-demo.example/products</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://evsigma-demo.example/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://evsigma-demo.example/faq</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://evsigma-demo.example/warranty</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://evsigma-demo.example/service</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://evsigma-demo.example/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://evsigma-demo.example/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://evsigma-demo.example/refund</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://evsigma-demo.example/app</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
